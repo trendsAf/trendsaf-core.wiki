@@ -1,1 +1,7 @@
-# Welcome to the trendsaf-core wiki!
+Welcome to Trendsaf **engineering** **playbook** wiki!
+
+- [0. Repo Readme](https://github.com/trendsAf/trendsaf-core.wiki/0.-Repo-Readme)
+- [1. Branch Naming](https://github.com/trendsAf/trendsaf-core.wiki/1.-Branch-Naming)
+- [2. Commit Message](https://github.com/trendsAf/trendsaf-core.wiki/2.-Commit-Message)
+- [3. Pull Request](https://github.com/trendsAf/trendsaf-core.wiki/3.-Pull-Request)
+- [4. CI CD](https://github.com/trendsAf/trendsaf-core.wiki/5.-CI-CD)
